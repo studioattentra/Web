@@ -1240,7 +1240,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .cta__facts { margin: 24px 0 30px; display: flex; flex-direction: column; gap: 10px; }
 .cta__facts li { position: relative; padding-left: 20px; font-size: 13.5px; color: var(--ivory); }
 .cta__facts li::before { content: ""; position: absolute; left: 0; top: 9px; width: 8px; height: 1px; background: var(--sage); }
-.cta__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 32px; }
+.cta__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 20px; margin-top: 44px; }
 .enquiry { padding: 30px 28px 28px; background: rgba(14, 24, 23, 0.55); }
 .enquiry h3 { font-family: var(--serif); font-weight: 400; font-size: 24px; color: var(--ivory); margin-bottom: 20px; }
 .enquiry__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
